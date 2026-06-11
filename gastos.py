@@ -1,0 +1,31 @@
+gastos = []
+
+
+def formatar(valor):
+    return f"R$ {valor:.2f}".replace(".", ",")
+
+
+while True:
+    print("\n--- CONTROLE DE GASTOS ---")
+    print("1. Adicionar gasto")
+    print("2. Ver gastos")
+    print("3. Ver total gasto")
+    print("4. Ver gastos por categoria")
+    print("5. Sair")
+
+
+    opcao = input("\nEscolha uma opção: ")
+
+    if opcao == "1":
+        valor = float(input("Digite o valor: "))
+        categoria = input("Digite a categoria: ")
+        descricao = input("Descrição: ")
+
+        gasto = {
+            "valor": valor,
+            "categoria": categoria,
+            "descricao": descricao
+            }
+
+        gastos.append(gasto)
+        print("\nGasto adicionado com sucesso")
