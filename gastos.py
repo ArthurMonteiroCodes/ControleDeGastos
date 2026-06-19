@@ -29,3 +29,16 @@ while True:
 
         gastos.append(gasto)
         print("\nGasto adicionado com sucesso")
+
+    elif opcao == "2":
+        print("\n--- LISTA DE GASTOS ---")
+        for g in gastos:
+            print(f"{g['descricao']} | {formatar(g['valor'])} ({g['categoria']})")
+
+    elif opcao == "3":
+        print("\n--- TOTAL GASTO ---\n")
+        total = 0
+        for g in gastos:
+            total += g['valor']
+
+        print(formatar(total))
