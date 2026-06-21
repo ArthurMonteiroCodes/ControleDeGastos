@@ -42,3 +42,20 @@ while True:
             total += g['valor']
 
         print(formatar(total))
+
+    elif opcao == "4":
+        buscar_categoria = input("\nDigite a categoria: ")
+        total = 0
+
+        for g in gastos:
+            if g['categoria'].lower() == buscar_categoria.lower():
+                total += g["valor"] 
+
+        print(f"Total na categoria {buscar_categoria}: {formatar(total)}")
+
+    elif opcao == "5":
+        print("Saindo...")
+        break
+
+    else:
+        print("Opção inválida! Digite novamente...")
